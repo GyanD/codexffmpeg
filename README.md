@@ -22,6 +22,15 @@ The changelog for the builds can be found [here](https://www.gyan.dev/ffmpeg/bui
          <img alt="Transloadit.com" src="../assets/logo-transloadit-the-file-api.png" align="center" width="20%" />
        </picture>
     </a>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://www.rendi.dev?utm_source=gyan.dev&utm_medium=referral&utm_campaign=sponsorship&utm_content=github-readme" rel="sponsored"
+       width="20%;">
+       <picture>
+         <source media="(prefers-color-scheme: dark)"  srcset="../assets/logo-rendi-ffmpeg-api-dark.png">
+         <source media="(prefers-color-scheme: light)" srcset="../assets/logo-rendi-ffmpeg-api-light.png">
+         <img alt="Rendi.dev" src="../assets/logo-rendi-ffmpeg-api-light.png" align="center" width="15%" />
+       </picture>
+    </a>
   </div>
 
 ----
